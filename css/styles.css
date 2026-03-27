@@ -1,0 +1,84 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;700&display=swap');
+
+/* VARIABLES */
+:root {
+  --primary: #2c3e50;
+  --secondary: #3498db;
+  --accent: #e74c3c;
+  --light: #ecf0f1;
+  --dark: #222;
+
+  --font: 'Roboto', sans-serif;
+}
+
+/* GENERAL */
+body {
+  font-family: var(--font);
+  background-color: var(--light);
+  color: var(--dark);
+}
+
+/* HEADER */
+header {
+  background-color: var(--primary);
+  color: white;
+  padding: 10px;
+}
+
+nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+nav ul {
+  display: flex;
+  gap: 15px;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+}
+
+/* HOVER */
+nav a:hover {
+  color: var(--secondary);
+}
+
+/* MAIN */
+main {
+  padding: 20px;
+}
+
+/* FORM */
+form {
+  display: flex;
+  flex-direction: column;
+  max-width: 400px;
+}
+
+input, textarea {
+  margin-bottom: 10px;
+  padding: 8px;
+  border: 1px solid #ccc;
+}
+
+/* BOTON */
+button {
+  background-color: var(--secondary);
+  color: white;
+  border: none;
+  padding: 10px;
+}
+
+button:hover {
+  background-color: var(--accent);
+}
+
+/* RESPONSIVE */
+@media (max-width: 600px) {
+  nav ul {
+    display: none;
+  }
+}
