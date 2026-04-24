@@ -76,6 +76,18 @@ button:hover {
   background-color: var(--accent);
 }
 
+.anio{
+  color: #ccc;
+}
+
+.estudio p{
+  margin: 0;
+}
+
+.salto{
+  margin-top: 5px !important;
+}
+
 /* RESPONSIVE */
 @media (max-width: 600px) {
   nav ul {
